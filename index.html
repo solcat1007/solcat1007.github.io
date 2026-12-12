@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLCAT · 产生式推理工坊与开源作品总览</title>
+  <meta name="description" content="SOLCAT 开源工程门户：自研 MYCIN 产生式规则推理引擎、34 个领域专家系统矩阵、3D 文旅地图、AI Agent 技能包与零依赖前端工具总览。" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="icon.svg" alt="SOLCAT" />
+        <span>SOLCAT</span>
+        <span class="brand-sub">推理工坊与开源档案</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" href="#featured">代表工程</a>
+        <a class="nav-link" href="#directory">全部项目</a>
+        <a class="nav-link" href="#architecture">推理体系</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" title="切换明暗主题 (快捷键 T)">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span id="theme-label">深色</span>
+          <kbd class="kbd">T</kbd>
+        </button>
+        <a class="icon-btn" href="https://github.com/solcat1007" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+            <path d="M9 18c-4.51 2-5-2-7-2"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Asymmetric Split Hero: Left thesis + metrics, Right live MYCIN inference workbench -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-tag">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>SOLCAT OPEN SOURCE PORTFOLIO · 2026</span>
+          </div>
+          <h1 class="hero-title">把确定性规则与不确定性证据做成打开即用的软件</h1>
+          <p class="hero-desc">
+            围绕自研产生式推理引擎与零依赖前端工艺构建开源工具链：从正向与反向链推理内核、可视化规则工作台、静态知识库审计器，到 34 个跨领域专家系统、3D 中国文旅地图与多语言算法对拍实验。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#directory">
+              <span>浏览全部项目</span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="https://solcat1007.github.io/expert-studio/" target="_blank" rel="noopener">
+              <span>启动规则工作台 IDE</span>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+
+          <div class="metrics-row">
+            <div class="metric-item">
+              <span class="metric-val" id="metric-total-projects">65</span>
+              <span class="metric-lbl">公开开源项目</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">34</span>
+              <span class="metric-lbl">产生式专家系统</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">836</span>
+              <span class="metric-lbl">领域产生式规则</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">0</span>
+              <span class="metric-lbl">运行时第三方依赖</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live MYCIN Forward-Chaining Workbench -->
+        <div class="workbench" aria-label="实时 MYCIN 推理演算台">
+          <div class="wb-header">
+            <div class="wb-title">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16M4 12h10M4 18h16"/><circle cx="18" cy="12" r="2"/>
+              </svg>
+              <span>实时 MYCIN 正向链推理演算台</span>
+            </div>
+            <div class="wb-controls">
+              <select id="wb-scenario" class="wb-select" aria-label="切换推理场景"></select>
+              <select id="wb-strategy" class="wb-select" aria-label="切换冲突消解策略">
+                <option value="priority">策略：优先级消解</option>
+                <option value="specificity">策略：特异度消解</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="wb-body">
+            <div>
+              <div class="wb-section-head">
+                <span>点击勾选或取消观测事实（右侧数字为证据初始 CF）</span>
+                <span class="mono" id="wb-rule-meta"></span>
+              </div>
+              <div class="facts-grid" id="wb-facts"></div>
+            </div>
+
+            <div class="wb-results">
+              <div class="wb-box">
+                <div class="wb-section-head">
+                  <span>推导结论与合成置信度</span>
+                  <span class="mono">CF = CF₁ + CF₂(1 − CF₁)</span>
+                </div>
+                <div id="wb-conclusions"></div>
+              </div>
+
+              <div class="wb-box">
+                <div class="wb-section-head">
+                  <span>解释模块逐步触发轨迹</span>
+                  <span class="mono">EXPLAIN TRACE</span>
+                </div>
+                <ol class="trace-list" id="wb-trace"></ol>
+              </div>
+            </div>
+          </div>
+
+          <div class="wb-footer">
+            <span>同源内核驱动 Expert Studio 与全部 *-expert 应用</span>
+            <span class="mono">ExpertEngine v2.1</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Engineering Highlights -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">核心代表工程</h2>
+            <p class="section-sub">覆盖推理内核、知识工程工具链、Web 3D 空间可视化、复古桌面交互与计算机科学档案。</p>
+          </div>
+        </div>
+        <div class="featured-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Complete Interactive Repository Directory -->
+    <section class="section" id="directory">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">全部开源仓库检索</h2>
+            <p class="section-sub">支持按技术板块、专家系统细分领域筛选，点击“预览”可在当前页内沙盒直接运行在线站点。</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="项目分类">
+            <button type="button" class="filter-tab is-active" data-filter="all">
+              <span>全部</span><span class="tab-count" data-count="all">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="flagship">
+              <span>核心工程</span><span class="tab-count" data-count="flagship">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="expert">
+              <span>专家系统矩阵</span><span class="tab-count" data-count="expert">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="webtools">
+              <span>纯前端工具与小游戏</span><span class="tab-count" data-count="webtools">0</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="python">
+              <span>Python 与命令行</span><span class="tab-count" data-count="python">0</span>
+            </button>
+          </div>
+
+          <div class="search-box">
+            <svg class="ico search-ico" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+            </svg>
+            <input type="search" id="project-search" class="search-input" placeholder="检索项目名、领域或技术栈" aria-label="检索项目" />
+            <kbd class="kbd search-kbd">/</kbd>
+          </div>
+        </div>
+
+        <div class="subfilter-bar" id="expert-subfilters" hidden>
+          <span class="subfilter-lbl">细分领域：</span>
+          <button type="button" class="sub-chip is-active" data-domain="all">全部领域 (34)</button>
+          <button type="button" class="sub-chip" data-domain="health">医疗与身心健康 (7)</button>
+          <button type="button" class="sub-chip" data-domain="tech">IT 与工程排障 (6)</button>
+          <button type="button" class="sub-chip" data-domain="food">餐饮与风味诊断 (6)</button>
+          <button type="button" class="sub-chip" data-domain="nature">自然、户外与生态 (6)</button>
+          <button type="button" class="sub-chip" data-domain="learning">学科、人文与博弈 (9)</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Reasoning Toolchain Architecture -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">专家系统三层工程体系</h2>
+            <p class="section-sub">所有领域应用并非孤立脚本，而是围绕同一套序列化知识库规范与推理内核构建的分层系统。</p>
+          </div>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-card">
+            <div class="arch-step">01 / KERNEL LAYER</div>
+            <h3 class="arch-title">双端同源推理内核</h3>
+            <p class="arch-text">
+              Python 端 <span class="mono">expert-system</span> 与浏览器端 <span class="mono">engine.js</span> 共享一致的工作记忆、正向与反向链搜索、MYCIN 正负证据合并代数及四种冲突消解策略，JSON 知识库双向无损互通。
+            </p>
+          </div>
+          <div class="arch-card">
+            <div class="arch-step">02 / TOOLCHAIN LAYER</div>
+            <h3 class="arch-title">可视化 IDE 与静态审计</h3>
+            <p class="arch-text">
+              <span class="mono">expert-studio</span> 提供图形化 IF-THEN 规则编辑与实时沙盒调试；<span class="mono">solcat-kb-audit</span> 对任意 <span class="mono">kb.json</span> 执行循环依赖、不可达死规则、条件遮蔽与拓扑层级审计。
+            </p>
+          </div>
+          <div class="arch-card">
+            <div class="arch-step">03 / APPLICATION MATRIX</div>
+            <h3 class="arch-title">34 个零依赖离线领域应用</h3>
+            <p class="arch-text">
+              每个领域仓库遵循统一 PWA 离线规范，配备 21–32 条经过置信度校准的产生式规则、可追溯推理时间线与衍生案例检索视图，双击本地文件或通过 GitHub Pages 即可即开即用。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span>SOLCAT · 全部公开仓库均附 README 与开源协议。</span>
+      </div>
+      <div>
+        <span>快捷键：<kbd class="kbd">/</kbd> 检索 · <kbd class="kbd">T</kbd> 主题 · <kbd class="kbd">Esc</kbd> 返回 · 隐藏署名协议已就绪</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-page Sandbox Preview Drawer -->
+  <div class="drawer-backdrop" id="preview-drawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-bar">
+        <div class="drawer-info">
+          <span class="drawer-title" id="drawer-title">在线预览</span>
+          <span class="drawer-url" id="drawer-url"></span>
+        </div>
+        <div class="nav-actions">
+          <a class="icon-btn" id="drawer-repo" href="#" target="_blank" rel="noopener">
+            <span>仓库源码</span>
+          </a>
+          <a class="icon-btn" id="drawer-newtab" href="#" target="_blank" rel="noopener">
+            <span>新窗口打开</span>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <button type="button" class="icon-btn" id="drawer-close">
+            <span>关闭</span>
+            <kbd class="kbd">Esc</kbd>
+          </button>
+        </div>
+      </div>
+      <iframe class="drawer-frame" id="drawer-frame" title="项目在线预览" src="about:blank"></iframe>
+    </div>
+  </div>
+
+  <!-- SOLCAT Signature Easter Egg Modal -->
+  <div class="egg-modal" id="egg-modal" hidden>
+    <div class="egg-box" role="dialog" aria-modal="true" aria-label="SOLCAT 隐藏署名">
+      <pre class="egg-pre" id="egg-pre"></pre>
+      <p class="egg-note">SOLCAT EASTER EGG PROTOCOL v2.6 · 你触发了隐藏工程师署名卡。推理与造物永不止步。</p>
+      <button type="button" class="icon-btn" id="egg-close">关闭 <kbd class="kbd">Esc</kbd></button>
+    </div>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/workbench.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

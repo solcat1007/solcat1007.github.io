@@ -1,0 +1,16 @@
+{
+  "name": "SOLCAT · 推理工坊与开源作品总览",
+  "short_name": "SOLCAT",
+  "description": "专家系统与规则引擎 · AI Agent 工具 · 纯前端零依赖应用总控台",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#161513",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
