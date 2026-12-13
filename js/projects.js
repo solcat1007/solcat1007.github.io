@@ -37,10 +37,30 @@ window.SOLCAT_PROJECTS = [
     title: "KB Audit 知识库静态审计器",
     category: "flagship",
     stack: "Python 3 · HTML5 · DAG",
-    meta: "环检测 · 死规则审计",
+    meta: "7 项形式化检查",
     demo: "https://solcat1007.github.io/solcat-kb-audit/",
     featured: true,
     desc: "产生式规则库静态一致性分析工具：检测循环依赖、不可达死规则、条件遮蔽、CF 越界，并生成交互式规则依赖拓扑图。"
+  },
+  {
+    repo: "solcat-expert-mcp",
+    title: "Expert MCP 符号推理服务端",
+    category: "flagship",
+    stack: "Python 3 · MCP JSON-RPC 2.0",
+    meta: "5 个确定性推理工具",
+    demo: "",
+    featured: true,
+    desc: "零第三方依赖的 Model Context Protocol 服务端，让 Claude Code 与 AI Agent 直接调用正向/反向链推理、MYCIN 置信度合成与规则审计。"
+  },
+  {
+    repo: "solcat-sat-lab",
+    title: "SAT Lab 布尔可满足性实验室",
+    category: "flagship",
+    stack: "Python 3 · DPLL · HTML5",
+    meta: "单元传播 · CNF 归约",
+    demo: "https://solcat1007.github.io/solcat-sat-lab/",
+    featured: true,
+    desc: "零依赖 DPLL 布尔可满足性求解引擎与逐步回溯调试台，内置 N 皇后、地图三着色、真假话谜题与鸽巢原理 UNSAT 证伪编译。"
   },
   {
     repo: "win7-web",
@@ -57,11 +77,11 @@ window.SOLCAT_PROJECTS = [
     repo: "open-problems-in-cs",
     title: "计算机科学 100 个开放问题档案",
     category: "flagship",
-    stack: "Python · Markdown · CC BY 4.0",
-    meta: "100 篇分级研究档案",
-    demo: "",
+    stack: "Python · HTML5 · CC BY 4.0",
+    meta: "100 档案 · 6 交互演示",
+    demo: "https://solcat1007.github.io/open-problems-in-cs/",
     featured: true,
-    desc: "对计算机科学 100 个未解与条件可解问题进行严谨分级归档，附状态裁定、攻关路径与可运行实验脚本。"
+    desc: "对计算机科学 100 个未解与条件可解问题进行严谨分级归档，附在线阅读检索台、6 个浏览器交互演示与 8 个可运行复现实验。"
   },
   {
     repo: "sushixing",
