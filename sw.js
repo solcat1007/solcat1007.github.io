@@ -1,4 +1,4 @@
-const CACHE_NAME = "solcat-hub-v3";
+const CACHE_NAME = "solcat-hub-v4";
 const ASSETS = [
   "./",
   "./index.html",

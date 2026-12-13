@@ -2,6 +2,15 @@
 window.SOLCAT_PROJECTS = [
   // ===== 旗舰与核心工程 (flagship) =====
   {
+    repo: "solcat1007.github.io",
+    title: "SOLCAT 推理工坊与开源总门户",
+    category: "flagship",
+    stack: "HTML5 · MYCIN Engine · PWA",
+    meta: "70 仓检索 · 实时演算台",
+    demo: "https://solcat1007.github.io/",
+    desc: "账号根域名交互门户：首屏嵌入实时 MYCIN 正向链推理演算台，提供全量 70 个公开项目的分类检索与页内沙盒预览。"
+  },
+  {
     repo: "qingtu-travel-v2",
     title: "晴途 v3 · 3D 中国文旅地图",
     category: "flagship",
@@ -161,6 +170,7 @@ window.SOLCAT_PROJECTS = [
   { repo: "pet-expert", title: "猫狗健康问诊专家系统", category: "expert", domain: "health", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/pet-expert/", desc: "针对犬猫食欲、排泄、精神与皮毛异常提供居家观察与就医建议。" },
 
   // IT 与工程排障 (tech)
+  { repo: "prompt-expert", title: "AI 提示词工程诊断专家系统", category: "expert", domain: "tech", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/prompt-expert/", desc: "围绕需求表达、结构设计、约束控制与迭代调优诊断提示词翻车根因与改进策略。" },
   { repo: "sec-expert", title: "网络安全事件研判专家系统", category: "expert", domain: "tech", rules: 25, stack: "ExpertEngine · PWA", meta: "25 条规则", demo: "https://solcat1007.github.io/sec-expert/", desc: "基于流量异常、日志告警与进程行为辅助研判安全事件类型与止损动作。" },
   { repo: "devops-expert", title: "DevOps 故障排查专家系统", category: "expert", domain: "tech", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/devops-expert/", desc: "面向构建流水线、容器编排与发布异常进行根因定位与回滚决策推理。" },
   { repo: "network-expert", title: "网络故障诊断专家系统", category: "expert", domain: "tech", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/network-expert/", desc: "逐层排查物理链路、DNS、路由抖动与端口连通性并给出诊断命令。" },
