@@ -6,9 +6,9 @@ window.SOLCAT_PROJECTS = [
     title: "SOLCAT 推理工坊与开源总门户",
     category: "flagship",
     stack: "HTML5 · MYCIN Engine · PWA",
-    meta: "70 仓检索 · 实时演算台",
+    meta: "74 仓检索 · 实时演算台",
     demo: "https://solcat1007.github.io/",
-    desc: "账号根域名交互门户：首屏嵌入实时 MYCIN 正向链推理演算台，提供全量 70 个公开项目的分类检索与页内沙盒预览。"
+    desc: "账号根域名交互门户：首屏嵌入实时 MYCIN 正向链推理演算台，提供全量 74 个公开项目的分类检索与页内沙盒预览。"
   },
   {
     repo: "qingtu-travel-v2",
@@ -80,6 +80,46 @@ window.SOLCAT_PROJECTS = [
     demo: "https://solcat1007.github.io/solcat-rete-viz/",
     featured: true,
     desc: "零依赖 Charles Forgy Rete 规则编译与增量模式匹配器：可视化拆解 Alpha 过滤网、Beta 前缀共享与事实撤回令牌传播。"
+  },
+  {
+    repo: "solcat-bayes-net",
+    title: "Bayes Net 贝叶斯与因果推理台",
+    category: "flagship",
+    stack: "Python 3 · Pearl do() · SVG",
+    meta: "变量消元 · D-分离探针",
+    demo: "https://solcat1007.github.io/solcat-bayes-net/",
+    featured: true,
+    desc: "零依赖离散贝叶斯信念网络精确推断引擎：支持 Pearl do(X=x) 因果图手术、辛普森悖论对比与 Bayes-Ball 条件独立性判定。"
+  },
+  {
+    repo: "solcat-petri-lab",
+    title: "Petri Lab 并发死锁形式化验证台",
+    category: "flagship",
+    stack: "Python 3 · Petri Net · BFS",
+    meta: "可达标识图 · 死锁反例重放",
+    demo: "https://solcat1007.github.io/solcat-petri-lab/",
+    featured: true,
+    desc: "支持带权弧与抑制弧的 Petri 网并发模拟器与可达图穷举验证器，自动定位最短死锁反例路径并审计线性库所不变量。"
+  },
+  {
+    repo: "solcat-automata-studio",
+    title: "Automata Studio 正则与最简自动机",
+    category: "flagship",
+    stack: "Python 3 · Hopcroft DFA · SVG",
+    meta: "Thompson NFA · 等价性反例",
+    demo: "https://solcat1007.github.io/solcat-automata-studio/",
+    featured: true,
+    desc: "手写正则递归下降编译、Thompson NFA、子集构造 DFA、Hopcroft 分区最小化及乘积自动机无限串集等价性证明工作台。"
+  },
+  {
+    repo: "solcat-csp-vis",
+    title: "CSP Vis 弧相容与约束满足工坊",
+    category: "flagship",
+    stack: "Python 3 · AC-3 · MRV+MAC",
+    meta: "候选微格剪枝 · 回溯对拍",
+    demo: "https://solcat1007.github.io/solcat-csp-vis/",
+    featured: true,
+    desc: "有限域约束满足求解器：实时可视化 Mackworth AC-3 候选域微格收缩，并排对拍朴素回溯与 MRV+LCV+MAC 节点展开规模。"
   },
   {
     repo: "win7-web",
