@@ -63,6 +63,16 @@ window.SOLCAT_PROJECTS = [
     desc: "零依赖 DPLL 布尔可满足性求解引擎与逐步回溯调试台，内置 N 皇后、地图三着色、真假话谜题与鸽巢原理 UNSAT 证伪编译。"
   },
   {
+    repo: "solcat-rete-viz",
+    title: "Rete Viz 模式匹配编译实验室",
+    category: "flagship",
+    stack: "Python 3 · Forgy Rete · SVG",
+    meta: "Alpha/Beta 共享 · 增量撤回",
+    demo: "https://solcat1007.github.io/solcat-rete-viz/",
+    featured: true,
+    desc: "零依赖 Charles Forgy Rete 规则编译与增量模式匹配器：可视化拆解 Alpha 过滤网、Beta 前缀共享与事实撤回令牌传播。"
+  },
+  {
     repo: "win7-web",
     title: "Windows 7 网页仿真桌面",
     category: "flagship",
