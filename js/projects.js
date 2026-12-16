@@ -232,7 +232,7 @@ window.SOLCAT_PROJECTS = [
   { repo: "fishing-expert", title: "钓鱼鱼情研判专家系统", category: "expert", domain: "nature", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/fishing-expert/", desc: "综合气压水温、风向水深与目标鱼种推理钓位选择与饵料线组搭配。" },
   { repo: "camping-expert", title: "露营装备与故障研判专家系统", category: "expert", domain: "nature", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/camping-expert/", desc: "针对海拔温差、风雪地形与帐篷炉具异常给出露营装备核查建议。" },
   { repo: "astronomy-expert", title: "天文观测诊断专家系统", category: "expert", domain: "nature", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/astronomy-expert/", desc: "依据光害等级、视宁度、月相与望远镜口径推理当晚适宜观测目标。" },
-  { repo: "weather-expert", title: "天气现象研判专家系统", category: "expert", domain: "nature", rules: 21, stack: "ExpertEngine · PWA", meta: "21 条规则", demo: "https://solcat1007.github.io/weather-expert/", desc: "结合云状演变、气压变化与温湿露点进行常见中小尺度天气科普判读。" },
+  { repo: "weather-expert", title: "天气现象研判专家系统", category: "expert", domain: "nature", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/weather-expert/", desc: "结合云状演变、气压变化与温湿露点进行常见中小尺度天气科普判读。" },
 
   // 学科、人文与博弈 (learning)
   { repo: "logic-puzzle-expert", title: "逻辑推理谜题专家系统", category: "expert", domain: "learning", rules: 21, stack: "ExpertEngine · PWA", meta: "21 条规则", demo: "https://solcat1007.github.io/logic-puzzle-expert/", desc: "运用产生式规则求解经典真假话岛屿与约束满足逻辑谜题。" },
