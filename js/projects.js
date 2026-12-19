@@ -204,7 +204,7 @@ window.SOLCAT_PROJECTS = [
   { repo: "med-expert", title: "常见症状问诊专家系统", category: "expert", domain: "health", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/med-expert/", desc: "基于症状组合、持续时间与伴随体征进行常见轻症分诊科普推理。" },
   { repo: "emergency-expert", title: "急救处置指导专家系统", category: "expert", domain: "health", rules: 29, stack: "ExpertEngine · PWA", meta: "29 条规则", demo: "https://solcat1007.github.io/emergency-expert/", desc: "依据意识、呼吸、出血与环境条件推理紧急分级与现场处置演练步骤。" },
   { repo: "psychology-expert", title: "心理调适专家系统", category: "expert", domain: "health", rules: 27, stack: "ExpertEngine · PWA", meta: "27 条规则", demo: "https://solcat1007.github.io/psychology-expert/", desc: "结合困扰类型、持续周期与支持系统给出自我情绪调适参考方案。" },
-  { repo: "nutrition-expert", title: "营养膳食诊断专家系统", category: "expert", domain: "health", rules: 21, stack: "ExpertEngine · PWA", meta: "21 条规则", demo: "https://solcat1007.github.io/nutrition-expert/", desc: "针对饮食结构、作息与营养目标提供膳食平衡搭配推理。" },
+  { repo: "nutrition-expert", title: "营养膳食诊断专家系统", category: "expert", domain: "health", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/nutrition-expert/", desc: "针对饮食结构、作息与营养目标提供膳食平衡搭配推理。" },
   { repo: "fitness-expert", title: "健身训练专家系统", category: "expert", domain: "health", rules: 28, stack: "ExpertEngine · PWA", meta: "28 条规则", demo: "https://solcat1007.github.io/fitness-expert/", desc: "覆盖增肌、减脂、力量突破与运动恢复阶段的训练处方推理。" },
   { repo: "skincare-expert", title: "护肤与皮肤问题诊断专家系统", category: "expert", domain: "health", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/skincare-expert/", desc: "围绕肤质特征、屏障状态与成分耐受度进行护肤方案匹配推理。" },
   { repo: "pet-expert", title: "猫狗健康问诊专家系统", category: "expert", domain: "health", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/pet-expert/", desc: "针对犬猫食欲、排泄、精神与皮毛异常提供居家观察与就医建议。" },
@@ -217,6 +217,8 @@ window.SOLCAT_PROJECTS = [
   { repo: "dba-expert", title: "数据库故障诊断专家系统", category: "expert", domain: "tech", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/dba-expert/", desc: "定位慢查询锁等待、连接池耗尽、主从延迟与磁盘瓶颈问题。" },
   { repo: "car-expert", title: "汽车故障诊断专家系统", category: "expert", domain: "tech", rules: 32, stack: "ExpertEngine · PWA", meta: "32 条规则", demo: "https://solcat1007.github.io/car-expert/", desc: "结合异响、仪表故障灯、启动表现与工况推理车辆常见机械电路故障。" },
   { repo: "career-expert", title: "IT 职业规划专家系统", category: "expert", domain: "tech", rules: 27, stack: "ExpertEngine · PWA", meta: "27 条规则", demo: "https://solcat1007.github.io/career-expert/", desc: "根据技术栈偏好、工作年限与能力模型推理技术方向与进阶路径。" },
+  { repo: "pc-build-expert", title: "电脑装机兼容性诊断专家系统", category: "expert", domain: "tech", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/pc-build-expert/", desc: "依据 CPU 插槽、主板芯片组、内存代际与电源功率推理装机兼容性瓶颈与升级建议。" },
+  { repo: "watch-expert", title: "腕表选购与养护诊断专家系统", category: "expert", domain: "tech", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/watch-expert/", desc: "结合机芯类型、防水等级、表径与佩戴场景推理选表方向与走时/进水养护要点。" },
 
   // 餐饮与风味诊断 (food)
   { repo: "chef-expert", title: "菜谱搭配专家系统", category: "expert", domain: "food", rules: 28, stack: "ExpertEngine · PWA", meta: "28 条规则", demo: "https://solcat1007.github.io/chef-expert/", desc: "根据手头食材、口味偏好与烹饪器材推理家常菜谱与火候要点。" },
@@ -225,6 +227,7 @@ window.SOLCAT_PROJECTS = [
   { repo: "tea-expert", title: "茶叶冲泡诊断专家系统", category: "expert", domain: "food", rules: 21, stack: "ExpertEngine · PWA", meta: "21 条规则", demo: "https://solcat1007.github.io/tea-expert/", desc: "针对六大茶类发酵度、器皿材质与投茶量给出水温与出汤时间建议。" },
   { repo: "wine-expert", title: "葡萄酒品鉴与侍酒诊断专家系统", category: "expert", domain: "food", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/wine-expert/", desc: "围绕醒酒时间、侍酒温度、香气缺陷与餐酒搭配进行推理评估。" },
   { repo: "cocktail-expert", title: "鸡尾酒调制与配方诊断专家系统", category: "expert", domain: "food", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/cocktail-expert/", desc: "根据基酒风味、酸甜苦平衡与融水程度诊断调酒配方与摇合技法。" },
+  { repo: "perfume-expert", title: "香水选香与香调诊断专家系统", category: "expert", domain: "food", rules: 22, stack: "ExpertEngine · PWA", meta: "22 条规则", demo: "https://solcat1007.github.io/perfume-expert/", desc: "依据前中后调、香调家族、场合与季节推理选香方向与被稀释/串味的保存建议。" },
 
   // 自然、户外与生态 (nature)
   { repo: "plant-expert", title: "植物病虫害诊断专家系统", category: "expert", domain: "nature", rules: 26, stack: "ExpertEngine · PWA", meta: "26 条规则", demo: "https://solcat1007.github.io/plant-expert/", desc: "通过叶片黄化斑点、茎干状态与浇水光照条件识别植物病虫害。" },
